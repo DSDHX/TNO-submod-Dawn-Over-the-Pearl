@@ -2392,4 +2392,328 @@ spriteTypes = {
 		}
 		legacy_lazy_load = no
 	}
+
+	SpriteType = {
+		name = "GFX_DOP_GNG_Other_Possibility_Guangzhou_Bay"
+		texturefile = "gfx/interface/goal/sonyjapan_core/GFX_DOP_GNG_Other_Possibility_Guangzhou_Bay.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_DOP_GNG_Other_Possibility_Guangzhou_Bay_shine"
+		texturefile = "gfx/interface/goal/sonyjapan_core/GFX_DOP_GNG_Other_Possibility_Guangzhou_Bay.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goal/sonyjapan_core/GFX_DOP_GNG_Other_Possibility_Guangzhou_Bay.dds"
+			animationtexturefile = "gfx/interface/goal/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goal/sonyjapan_core/GFX_DOP_GNG_Other_Possibility_Guangzhou_Bay.dds"
+			animationtexturefile = "gfx/interface/goal/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+
+	SpriteType = {
+		name = "GFX_DOP_GNG_force_major_terrorism"
+		texturefile = "gfx/interface/goal/sonyjapan_core/GFX_DOP_GNG_force_major_terrorism.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_DOP_GNG_force_major_terrorism_shine"
+		texturefile = "gfx/interface/goal/sonyjapan_core/GFX_DOP_GNG_force_major_terrorism.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goal/sonyjapan_core/GFX_DOP_GNG_force_major_terrorism.dds"
+			animationtexturefile = "gfx/interface/goal/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goal/sonyjapan_core/GFX_DOP_GNG_force_major_terrorism.dds"
+			animationtexturefile = "gfx/interface/goal/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+
+	SpriteType = {
+		name = "GFX_DOP_GNG_against_criminal_offences"
+		texturefile = "gfx/interface/goal/sonyjapan_core/GFX_DOP_GNG_against_criminal_offences.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_DOP_GNG_against_criminal_offences_shine"
+		texturefile = "gfx/interface/goal/sonyjapan_core/GFX_DOP_GNG_against_criminal_offences.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goal/sonyjapan_core/GFX_DOP_GNG_against_criminal_offences.dds"
+			animationtexturefile = "gfx/interface/goal/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goal/sonyjapan_core/GFX_DOP_GNG_against_criminal_offences.dds"
+			animationtexturefile = "gfx/interface/goal/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+
+	SpriteType = {
+		name = "GFX_DOP_GNG_Cotton_Medical_Insurance"
+		texturefile = "gfx/interface/goal/sonyjapan_core/GFX_DOP_GNG_Cotton_Medical_Insurance.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_DOP_GNG_Cotton_Medical_Insurance_shine"
+		texturefile = "gfx/interface/goal/sonyjapan_core/GFX_DOP_GNG_Cotton_Medical_Insurance.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goal/sonyjapan_core/GFX_DOP_GNG_Cotton_Medical_Insurance.dds"
+			animationtexturefile = "gfx/interface/goal/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goal/sonyjapan_core/GFX_DOP_GNG_Cotton_Medical_Insurance.dds"
+			animationtexturefile = "gfx/interface/goal/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+
+	SpriteType = {
+		name = "GFX_DOP_GNG_pan_asian_develop_fund"
+		texturefile = "gfx/interface/goal/sonyjapan_core/GFX_DOP_GNG_pan_asian_develop_fund.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_DOP_GNG_pan_asian_develop_fund_shine"
+		texturefile = "gfx/interface/goal/sonyjapan_core/GFX_DOP_GNG_pan_asian_develop_fund.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goal/sonyjapan_core/GFX_DOP_GNG_pan_asian_develop_fund.dds"
+			animationtexturefile = "gfx/interface/goal/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goal/sonyjapan_core/GFX_DOP_GNG_pan_asian_develop_fund.dds"
+			animationtexturefile = "gfx/interface/goal/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+
+	SpriteType = {
+		name = "GFX_DOP_GNG_anti_black_department"
+		texturefile = "gfx/interface/goal/sonyjapan_core/GFX_DOP_GNG_anti_black_department.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_DOP_GNG_anti_black_department_shine"
+		texturefile = "gfx/interface/goal/sonyjapan_core/GFX_DOP_GNG_anti_black_department.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goal/sonyjapan_core/GFX_DOP_GNG_anti_black_department.dds"
+			animationtexturefile = "gfx/interface/goal/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goal/sonyjapan_core/GFX_DOP_GNG_anti_black_department.dds"
+			animationtexturefile = "gfx/interface/goal/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+
+	SpriteType = {
+		name = "GFX_DOP_GNG_Secret_Force_May"
+		texturefile = "gfx/interface/goal/sonyjapan_core/GFX_DOP_GNG_Secret_Force_May.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_DOP_GNG_Secret_Force_May_shine"
+		texturefile = "gfx/interface/goal/sonyjapan_core/GFX_DOP_GNG_Secret_Force_May.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goal/sonyjapan_core/GFX_DOP_GNG_Secret_Force_May.dds"
+			animationtexturefile = "gfx/interface/goal/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goal/sonyjapan_core/GFX_DOP_GNG_Secret_Force_May.dds"
+			animationtexturefile = "gfx/interface/goal/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+
+	SpriteType = {
+		name = "GFX_DOP_GNG_establishment_PRU"
+		texturefile = "gfx/interface/goal/sonyjapan_core/GFX_DOP_GNG_establishment_PRU.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_DOP_GNG_establishment_PRU_shine"
+		texturefile = "gfx/interface/goal/sonyjapan_core/GFX_DOP_GNG_establishment_PRU.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goal/sonyjapan_core/GFX_DOP_GNG_establishment_PRU.dds"
+			animationtexturefile = "gfx/interface/goal/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goal/sonyjapan_core/GFX_DOP_GNG_establishment_PRU.dds"
+			animationtexturefile = "gfx/interface/goal/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+
+	SpriteType = {
+		name = "GFX_DOP_GNG_Lay_Infrastructure"
+		texturefile = "gfx/interface/goal/sonyjapan_core/GFX_DOP_GNG_Lay_Infrastructure.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_DOP_GNG_Lay_Infrastructure_shine"
+		texturefile = "gfx/interface/goal/sonyjapan_core/GFX_DOP_GNG_Lay_Infrastructure.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goal/sonyjapan_core/GFX_DOP_GNG_Lay_Infrastructure.dds"
+			animationtexturefile = "gfx/interface/goal/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goal/sonyjapan_core/GFX_DOP_GNG_Lay_Infrastructure.dds"
+			animationtexturefile = "gfx/interface/goal/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
 }

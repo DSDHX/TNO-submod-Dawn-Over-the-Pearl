@@ -428,7 +428,7 @@ shared_focus = {
 # 新的十字路口：
 shared_focus = {
     id = DOP_GNG_faux_opening
-    icon = GFX_GNG_focus_a_state_of_unstay
+    icon = GFX_GNG_focus_new_fate_choice_of_gng
     relative_position_id = DOP_GNG_year_of_the_rain
     x = 0
     y = 7

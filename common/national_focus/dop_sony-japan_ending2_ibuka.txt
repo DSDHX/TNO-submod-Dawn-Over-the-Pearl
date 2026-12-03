@@ -120,7 +120,7 @@ shared_focus = {
 
 shared_focus = {
 	id = GNG_focus_reform_inefficient_administration #改革低效“人治”
-	icon = GFX_GNG_focus_a_state_of_unstay
+	icon = GFX_DOP_GNG_reform_inefficient_administration
 
 	relative_position_id = GNG_focus_never_look_back
 	x = 0
@@ -258,7 +258,7 @@ shared_focus = {
 
 shared_focus = {
 	id = GNG_focus_academic_golden_age #学术黄金时代
-	icon = GFX_GNG_focus_a_state_of_unstay
+	icon = GFX_DOP_GNG_academic_golden_age
 	
 	relative_position_id = GNG_focus_never_stop
 	x = 3

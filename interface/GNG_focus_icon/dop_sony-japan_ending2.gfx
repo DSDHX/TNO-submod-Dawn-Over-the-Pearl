@@ -150,4 +150,76 @@ spriteTypes = {
 		}
 		legacy_lazy_load = no
 	}
+
+	SpriteType = {
+		name = "GFX_DOP_GNG_academic_golden_age"
+		texturefile = "gfx/interface/goal/sonyjapan_ending2/GFX_DOP_GNG_academic_golden_age.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_DOP_GNG_academic_golden_age_shine"
+		texturefile = "gfx/interface/goal/sonyjapan_ending2/GFX_DOP_GNG_academic_golden_age.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goal/sonyjapan_ending2/GFX_DOP_GNG_academic_golden_age.dds"
+			animationtexturefile = "gfx/interface/goal/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goal/sonyjapan_ending2/GFX_DOP_GNG_academic_golden_age.dds"
+			animationtexturefile = "gfx/interface/goal/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
+
+	SpriteType = {
+		name = "GFX_DOP_GNG_reform_inefficient_administration"
+		texturefile = "gfx/interface/goal/sonyjapan_ending2/GFX_DOP_GNG_reform_inefficient_administration.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_DOP_GNG_reform_inefficient_administration_shine"
+		texturefile = "gfx/interface/goal/sonyjapan_ending2/GFX_DOP_GNG_reform_inefficient_administration.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goal/sonyjapan_ending2/GFX_DOP_GNG_reform_inefficient_administration.dds"
+			animationtexturefile = "gfx/interface/goal/shine_overlay.dds"
+			animationrotation = -90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goal/sonyjapan_ending2/GFX_DOP_GNG_reform_inefficient_administration.dds"
+			animationtexturefile = "gfx/interface/goal/shine_overlay.dds"
+			animationrotation = 90.0
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 }
+		}
+		legacy_lazy_load = no
+	}
 }

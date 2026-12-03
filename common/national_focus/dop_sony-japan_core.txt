@@ -740,7 +740,7 @@ shared_focus = {
 
 shared_focus = {
 	id = GNG_focus_pan_asian_develop_fund #泛亚发展基金
-	icon = GFX_goal_unknown
+	icon = GFX_DOP_GNG_pan_asian_develop_fund
 
 	relative_position_id = GNG_focus_gng_central_bank
 
@@ -1030,7 +1030,7 @@ shared_focus = {
 
 shared_focus = {
 	id = GNG_focus_court #对簿公堂
-	icon = GFX_goal_unknown
+	icon = GFX_GNG_focus_minseifu_represent_people
 
 	relative_position_id = GNG_focus_gng_central_bank
 
@@ -1282,7 +1282,7 @@ shared_focus = {
 # 新民生工程：
 shared_focus = {
     id = DOP_GNG_New_Livelihood_Project
-    icon = GFX_GNG_focus_a_state_of_unstay
+    icon = GFX_GNG_focus_new_livelihood_projects
     relative_position_id = DOP_GNG_Industrial_Upgrade
     x = -3
     y = 3
@@ -1346,7 +1346,7 @@ shared_focus = {
 # 铺设血管：
 shared_focus = {
     id = DOP_GNG_Lay_Infrastructure
-    icon = GFX_GNG_focus_a_state_of_unstay
+    icon = GFX_DOP_GNG_Lay_Infrastructure
     relative_position_id = DOP_GNG_Industrial_Upgrade
     x = 3
     y = 4
@@ -1362,7 +1362,7 @@ shared_focus = {
 # 木棉花医疗保险：
 shared_focus = {
     id = DOP_GNG_Cotton_Medical_Insurance
-    icon = GFX_GNG_focus_a_state_of_unstay
+    icon = GFX_DOP_GNG_Cotton_Medical_Insurance
     relative_position_id = DOP_GNG_Industrial_Upgrade
     x = -5
     y = 5
@@ -1410,7 +1410,7 @@ shared_focus = {
 # 广州湾的另一个可能：
 shared_focus = {
     id = DOP_GNG_Other_Possibility_Guangzhou_Bay
-    icon = GFX_GNG_focus_a_state_of_unstay
+    icon = GFX_DOP_GNG_Other_Possibility_Guangzhou_Bay
     relative_position_id = DOP_GNG_Industrial_Upgrade
     x = 1
     y = 5
@@ -2982,7 +2982,7 @@ shared_focus = {
 
 shared_focus = {
 	id = GNG_focus_against_criminal_offences #打击刑事犯罪
-	icon = GFX_goal_unknown
+	icon = GFX_DOP_GNG_against_criminal_offences
 
 	relative_position_id = GNG_focus_shield_of_the_Rising_Sun
 
@@ -3173,7 +3173,7 @@ shared_focus = {
 
 shared_focus = {
 	id = GNG_focus_establishment_PRU #设立警备警察部门
-	icon = GFX_goal_unknown
+	icon = GFX_DOP_GNG_establishment_PRU
 
 	relative_position_id = GNG_focus_shield_of_the_Rising_Sun
 
@@ -3281,7 +3281,7 @@ shared_focus = {
 
 shared_focus = {
 	id = GNG_focus_Secret_Force_May #秘密实动部队“零”
-	icon = GFX_goal_unknown
+	icon = GFX_DOP_GNG_Secret_Force_May
 
 	relative_position_id = GNG_focus_shield_of_the_Rising_Sun
 
@@ -3308,7 +3308,7 @@ shared_focus = {
 
 shared_focus = {
 	id = GNG_focus_force_major_terrorism #应对重大恐怖主义事件……
-	icon = GFX_goal_unknown
+	icon = GFX_DOP_GNG_force_major_terrorism
 
 	relative_position_id = GNG_focus_shield_of_the_Rising_Sun
 
@@ -3334,7 +3334,7 @@ shared_focus = {
 
 shared_focus = {
 	id = GNG_focus_anti_black_department #独立的反黑部门
-	icon = GFX_goal_unknown
+	icon = GFX_DOP_GNG_anti_black_department
 
 	relative_position_id = GNG_focus_shield_of_the_Rising_Sun
 
